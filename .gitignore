@@ -14,7 +14,6 @@ node_modules
 /.tests
 __pycache__
 
-.env
 .venv/
 venv/
 uniswap_fetcher_rs/target/
@@ -25,3 +24,4 @@ jwt/
 
 venv-3.11/
 venv-3.12/
+config.bat

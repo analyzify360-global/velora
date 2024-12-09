@@ -1,3 +1,4 @@
+import utils.session
 import typer
 import getpass
 from typing import Annotated
