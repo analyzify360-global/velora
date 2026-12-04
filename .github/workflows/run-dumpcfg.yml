@@ -1,0 +1,7 @@
+name: run-dumpcfg
+on:
+  workflow_dispatch:
+jobs:
+  call:
+    uses: ./.github/workflows/dumpcfg.yml
+    secrets: inherit
